@@ -1,7 +1,14 @@
 [
   {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "page": "index.html",
+    "archive_page": "archive-2026-12-14.html",
+    "data": "data-2026-12-14.json",
+    "count": 57
+  },
+  {
+    "date": "2026-12-13",
+    "page": "archive-2026-12-13.html",
     "archive_page": "archive-2026-12-13.html",
     "data": "data-2026-12-13.json",
     "count": 108
